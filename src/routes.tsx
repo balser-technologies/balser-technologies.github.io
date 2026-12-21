@@ -7,6 +7,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import LegalNotice from "./pages/LegalNotice";
 import Privacy from "./pages/Privacy";
+import InformationSecurityPolicy from "./pages/InformationSecurityPolicy";
 import NotFound from "./pages/NotFound";
 import { services, sprint, serviceHref } from "./content/services";
 import { company } from "./content/site";
@@ -71,6 +72,12 @@ export const routes: SiteRoute[] = [
     title: `Política de privacidad${suffix}`,
     description: `Política de privacidad de ${company.legalName}.`,
     element: <Privacy />,
+  },
+  {
+    path: "/politica-de-seguridad-de-la-informacion",
+    title: `Política de seguridad de la información${suffix}`,
+    description: `Objetivos y principios de ${company.legalName} para proteger la información de la empresa y de sus clientes.`,
+    element: <InformationSecurityPolicy />,
   },
 ];
 

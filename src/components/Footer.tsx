@@ -13,6 +13,7 @@ const companyLinks = [
 const legalLinks = [
   { label: "Aviso legal", href: "/aviso-legal" },
   { label: "Política de privacidad", href: "/privacidad" },
+  { label: "Política de seguridad de la información", href: "/politica-de-seguridad-de-la-informacion" },
 ];
 
 const Footer = () => (
@@ -85,7 +86,7 @@ const Footer = () => (
           <p>
             © {new Date().getFullYear()} {company.legalName} · NIF {company.taxId} · {company.registeredAddress}
           </p>
-          <ul className="flex flex-wrap justify-center gap-4 md:gap-6">
+          <ul className="flex flex-wrap justify-center gap-x-4 gap-y-3 md:gap-x-6 lg:justify-end">
             {legalLinks.map((link) => (
               <li key={link.label}>
                 <a href={link.href} className="hover:text-brand-orange transition-colors">
